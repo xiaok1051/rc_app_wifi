@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Car body -->
+    <path
+        android:fillColor="#00F5FF"
+        android:pathData="M34,48 L74,48 L74,62 L34,62 Z"/>
+    <!-- Car front -->
+    <path
+        android:fillColor="#00F5FF"
+        android:pathData="M48,38 L60,38 L60,48 L48,48 Z"/>
+    <!-- Wheels -->
+    <path
+        android:fillColor="#00F5FF"
+        android:pathData="M36,62 L42,62 L42,70 L36,70 Z"/>
+    <path
+        android:fillColor="#00F5FF"
+        android:pathData="M66,62 L72,62 L72,70 L66,70 Z"/>
+    <path
+        android:fillColor="#00F5FF"
+        android:pathData="M36,40 L42,40 L42,48 L36,48 Z"/>
+    <path
+        android:fillColor="#00F5FF"
+        android:pathData="M66,40 L72,40 L72,48 L66,48 Z"/>
+    <!-- Direction indicator -->
+    <path
+        android:fillColor="#39FF14"
+        android:pathData="M50,30 L58,30 L54,24 Z"/>
+</vector>
